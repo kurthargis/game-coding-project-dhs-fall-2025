@@ -1,27 +1,44 @@
-# game-coding-project-dhs-fall-2025
-# 🎮 Final Week Coding Challenge: Game Modification Project
+### 👉 [click here to play the game](https://karthiknedunchezhiyan.github.io/google-chrome-dino/) 👈
 
-Welcome to your final-week coding challenge!  
-This project lets you combine **coding and creativity** — you’ll fork a simple open-source game and **change it in as many ways as you can**.
+![chrom-dino-clip](www/assets/chrome-dino.gif)
 
----
+## Google Chrome Dinosaur Game
 
-## 🧩 Objective
-You will:
-1. **Fork this repository** into your own GitHub account.
-2. **Clone** it to your computer.
-3. Experiment with the game code — add new features, tweak logic, modify visuals, break and fix things!
-4. **Document** every change you make in your `change_journal.md`.
-5. When finished, **create a Pull Request (PR)** back to this main repo.
+This is a recreation of everyone's favorite offline companion, [google chrome dinosaur game](https://en.wikipedia.org/wiki/Dinosaur_Game), with the same classic monochrome interface.
 
----
+Live demo available [here](http://karthiknedunchezhiyan.github.io/google-chrome-dino/).
 
-## 🪜 Steps
+## Screenshots
 
-### Step 1: Fork
-Click the **“Fork”** button (top-right corner of this page). This creates your own copy on GitHub.
+Screenshot 1             |
+:-------------------------:
+![](www/assets/game_run.png)
 
-### Step 2: Clone
-Copy your fork’s URL and run:
-```bash
-git clone https://github.com/YOUR-USERNAME/game-coding-project.git
+Screenshot 2             |
+:-------------------------:
+![](www/assets/game_over.png)
+
+Screenshot 3             |
+:-------------------------:
+![](www/assets/game_run_dark.png)
+
+Screenshot 4             |
+:-------------------------:
+![](www/assets/game_over_dark.png)
+
+
+## Functionality
+
+- ✅ Cactus obstacles.
+- ✅ Bird obstacles.
+- ✅ Spacebar keypress on PC or click on touch devices should make the dino jump.
+- ✅ Parallax view.
+- ✅ Mobile responsiveness.
+- ✅ Gradual increase in game speed.
+- ✅ Day and night cycle.
+- ⬜️ Duck position.
+- ⬜️ Small jump on quick tap.
+
+## Contributing
+
+Suggestions are always welcome
